@@ -147,12 +147,46 @@ domain-aware-rag/
 
 ## License
 
-[Add your license here]
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+Copyright (c) 2026 likhith2366
 
 ## Contributing
 
-[Add contribution guidelines here]
+Contributions are welcome! Here's how you can help:
+
+### Getting Started
+
+1. Fork the repository
+2. Clone your fork: `git clone https://github.com/your-username/domain-aware-rag.git`
+3. Create a new branch: `git checkout -b feature/your-feature-name`
+4. Make your changes
+5. Test your changes thoroughly
+6. Commit with clear messages: `git commit -m "Add: description of your feature"`
+7. Push to your fork: `git push origin feature/your-feature-name`
+8. Open a Pull Request
+
+### Guidelines
+
+- Follow existing code style and conventions
+- Add comments for complex logic
+- Update documentation if you change functionality
+- Test your changes before submitting
+- Keep pull requests focused on a single feature/fix
+
+### Ideas for Contributions
+
+- Add support for more document formats (DOCX, TXT, etc.)
+- Implement caching for improved performance
+- Add unit tests and integration tests
+- Improve UI/UX design
+- Add multilingual support
+- Enhance error handling and logging
 
 ## Support
 
-For issues and questions, please [open an issue](your-repo-url/issues).
+For issues and questions:
+- Open an issue on GitHub
+- Provide detailed description of the problem
+- Include error messages and logs if applicable
+- Specify your environment (OS, Python version, etc.)
